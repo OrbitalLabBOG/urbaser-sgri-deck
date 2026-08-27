@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SGRI+ · Centro de decisión comercial</title>
+  <link rel="icon" href="assets/urbaser.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-v1.css">
+  <style>.export .reveal{opacity:1!important;transform:none!important}@media print{.reveal{opacity:1!important;transform:none!important}}</style>
+</head>
+<body>
+<main class="deck">
+  <section class="slide business-slide active" data-title="Entender el negocio" data-beats="6" data-note="Abrir por la operación, no por IA. Urbaser ya tiene el activo difícil: generadores, centros, inventario, trazabilidad y compradores. La oportunidad está en estandarizar la decisión comercial. Las cifras son del deck de Urbaser; 1% es sensibilidad, no promesa.">
+    <img class="industrial-bg" src="assets/cei-industrial.png" alt="Centro industrial de valorización de materiales">
+    <div class="shade"></div>
+    <header class="brandbar"><img src="assets/urbaser.png" alt="Urbaser"><span>SGRI+ · Centro de decisión comercial</span><img src="assets/orbital.png" alt="Orbital Lab"></header>
+    <div class="slide-index">01 / 05</div>
+    <div class="business-copy reveal">
+      <span class="eyebrow">ENTENDIMIENTO DEL NEGOCIO</span>
+      <h1>Urbaser ya tiene<br><em>el activo difícil.</em></h1>
+      <p>La red física, el inventario, la trazabilidad y los compradores ya existen. La fuga aparece al decidir <b>cuándo vender, a quién y bajo qué condiciones.</b></p>
+    </div>
+    <div class="business-flow" aria-label="Cadena de valorización de materiales">
+      <img class="players-strip" src="assets/business-players-v1.png" alt="Seis escenas de la cadena de valorización: generación, acopio, CEI, trazabilidad, coordinación y comprador">
+      <svg viewBox="0 0 1060 180" aria-hidden="true">
+        <path class="base-path" d="M55 90 H1005"/>
+        <path class="path-seg p1 beat" data-beat="1" d="M55 90 H225"/>
+        <path class="path-seg p2 beat" data-beat="2" d="M225 90 H395"/>
+        <path class="path-seg p3 beat" data-beat="3" d="M395 90 H565"/>
+        <path class="path-seg p4 beat" data-beat="4" d="M565 90 H735"/>
+        <path class="path-seg p5 beat" data-beat="5" d="M735 90 H905"/>
+        <path class="path-seg value-path beat" data-beat="6" d="M905 114 C825 165 748 165 735 114"/>
+      </svg>
+      <div class="material-token"><i></i><span>LOTE</span></div>
+      <article class="biz-node n1 beat" data-beat="1"><i>01</i><b>Generadores</b><small>industria · recuperadores</small></article>
+      <article class="biz-node n2 beat" data-beat="2"><i>02</i><b>Acopio</b><small>separar · pesar · clasificar</small></article>
+      <article class="biz-node n3 beat" data-beat="3"><i>03</i><b>CEI</b><small>consolidar · acondicionar</small></article>
+      <article class="biz-node n4 beat" data-beat="4"><i>04</i><b>SGRI</b><small>inventario · trazabilidad</small></article>
+      <article class="biz-node decision n5 beat" data-beat="5"><i>05</i><b>Coordinador</b><small>precio · plazo · comprador</small><strong>AQUÍ SE FORMA LA DECISIÓN</strong></article>
+      <article class="biz-node n6 beat" data-beat="6"><i>06</i><b>Compradores</b><small>transformadores verificados</small></article>
+    </div>
+    <div class="stats-ribbon beat" data-beat="6">
+      <div><b>2.400</b><span>toneladas / mes</span></div>
+      <div><b>400+</b><span>operaciones / mes</span></div>
+      <div><b>$2.050 M</b><span>ingreso mensual</span></div>
+      <div class="value-stat"><b>1% ≈ $20,5 M</b><span>sensibilidad mensual*</span></div>
+      <small>*Base del deck Urbaser. Sensibilidad aritmética antes de cambios de volumen, mezcla o costos; no es una promesa.</small>
+    </div>
+  </section>
+
+  <section class="slide data-slide" data-title="El ciclo del dato" data-beats="6" data-note="Narrar un lote. Entra desde SGRI, se combina con señales externas, se normaliza, recibe una banda con confianza y acción, compite entre compradores y vuelve como cierre real. No existe una API única de precio spot Colombia: la referencia se triangula y mejora con las propias pujas.">
+    <img class="data-visual-bg" src="assets/data-cycle-industrial-v1.png" alt="Centro de valorización conectado por un flujo de datos entre operación, control y mercado">
+    <div class="data-shade"></div>
+    <header class="brandbar"><img src="assets/urbaser.png" alt="Urbaser"><span>SGRI+ · Centro de decisión comercial</span><img src="assets/orbital.png" alt="Orbital Lab"></header>
+    <div class="slide-index">02 / 05</div>
+    <div class="headline">
+      <span class="eyebrow">EL CICLO DEL DATO</span>
+      <h2>De señales dispersas a<br><em>una decisión defendible.</em></h2>
+      <p>No buscamos un “precio mágico”: construimos una banda, su confianza, una acción y la explicación.</p>
+    </div>
+    <div class="source internal beat" data-beat="1"><span>DATOS INTERNOS</span><b>SGRI</b><small>inventario · calidad · costo · histórico · compradores</small><i class="source-dot"></i></div>
+    <div class="source external beat" data-beat="2"><span>SEÑALES DE MERCADO</span><b>Colector gobernado</b><small>Acoplásticos · TRM · DANE/Comtrade · SUI · índices · RFQ</small><i class="source-dot"></i></div>
+    <div class="data-cycle">
+      <svg viewBox="0 0 760 390" aria-hidden="true">
+        <path class="cycle-base" d="M95 190 C95 70 265 38 380 80 C495 38 665 70 665 190 C665 310 495 342 380 300 C265 342 95 310 95 190Z"/>
+        <path class="cycle-active beat" data-beat="3" d="M95 190 C95 70 265 38 380 80"/>
+        <path class="cycle-active beat" data-beat="4" d="M380 80 C495 38 665 70 665 190"/>
+        <path class="cycle-active beat" data-beat="5" d="M665 190 C665 310 495 342 380 300"/>
+        <path class="cycle-active feedback beat" data-beat="6" d="M380 300 C265 342 95 310 95 190"/>
+      </svg>
+      <article class="cycle-node c1 beat" data-beat="3"><i>01</i><b>Unificar</b><small>raw · linaje · calidad</small></article>
+      <article class="cycle-node c2 beat" data-beat="4"><i>02</i><b>Estimar</b><small>banda · confianza · drivers</small></article>
+      <article class="cycle-node c3 beat" data-beat="5"><i>03</i><b>Decidir</b><small>acción · piso · compradores</small></article>
+      <article class="cycle-node c4 beat" data-beat="6"><i>04</i><b>Competir</b><small>pujas · valor neto · cierre</small></article>
+      <div class="data-token"><span>LOTE</span><b>24,6 t</b></div>
+      <div class="cycle-center"><span>SALIDA</span><strong>Banda + confianza</strong><b>Acción sugerida</b><small>con explicación y revisión humana</small></div>
+    </div>
+    <div class="data-console beat" data-beat="6"><i></i><span id="data-event">Leyendo lote desde SGRI…</span><b id="data-result">calidad y términos identificados</b><strong id="data-time">00:00</strong></div>
+    <div class="data-principle beat" data-beat="6"><span>El cierre real vuelve al ciclo</span><b>la mejor fuente futura será el mercado propio de Urbaser.</b></div>
+  </section>
+
+  <section class="slide product-slide" data-title="La visual del producto" data-beats="4" data-note="Esta es una visual conceptual, no una promesa de pantalla final. Mostrar tres cosas: prioridades expresadas en dinero, recomendación como banda explicada y comparación de pujas por valor neto. El coordinador conserva la decisión y el motivo del override queda trazado.">
+    <header class="brandbar"><img src="assets/urbaser.png" alt="Urbaser"><span>SGRI+ · Centro de decisión comercial</span><img src="assets/orbital.png" alt="Orbital Lab"></header>
+    <div class="slide-index">03 / 05</div>
+    <div class="product-title"><span class="eyebrow">VISUAL DE PRODUCTO</span><h2>El coordinador abre SGRI+<br>y sabe <em>qué decidir hoy.</em></h2></div>
+    <div class="product-render beat" data-beat="1">
+      <img src="assets/platform-sgri-urbaser-v1.png" alt="Concepto visual de SGRI+ con decisiones, banda de precio, acción sugerida y ofertas por valor neto">
+    </div>
+    <div class="product-callouts">
+      <article class="product-callout pc1 beat" data-beat="2"><i>01</i><span>PRIORIZAR</span><b>Qué lote requiere una decisión hoy</b></article>
+      <article class="product-callout pc2 beat" data-beat="3"><i>02</i><span>RECOMENDAR</span><b>Banda, confianza y acción sugerida</b></article>
+      <article class="product-callout pc3 beat" data-beat="4"><i>03</i><span>CAPTURAR VALOR</span><b>Comparar ofertas por valor neto</b></article>
+    </div>
+    <div class="app-shell beat" data-beat="1">
+      <aside class="app-nav"><div class="app-logo"><i></i><b>SGRI+</b></div><span class="active">Hoy</span><span>Lotes</span><span>Mercado</span><span>Compradores</span><span>Impacto</span><small>COORDINADOR · BOGOTÁ</small></aside>
+      <main class="app-main">
+        <div class="app-top"><div><small>Buenos días, Camila</small><b>4 lotes requieren una decisión</b></div><span>Última actualización · 08:42</span></div>
+        <div class="app-kpis"><article><small>VALOR EXPUESTO</small><b>$18,2 M</b><i>esta semana</i></article><article><small>PUJAS ACTIVAS</small><b>17</b><i>6 compradores</i></article><article><small>CONFIANZA MEDIA</small><b>71%</b><i>3 materiales</i></article></div>
+        <div class="app-grid">
+          <section class="lot-card beat" data-beat="2"><header><div><small>LOTE PRIORITARIO · CEI BOGOTÁ</small><b>Cartón corrugado · 24,6 t</b></div><span>vence en 18 h</span></header><div class="band"><i></i><span class="low">$755</span><span class="suggest">$790</span><span class="high">$805/kg</span><b></b></div><div class="recommendation"><i>↗</i><div><small>ACCIÓN SUGERIDA</small><b>Publicar hoy a 6 compradores</b><span>Piso económico $772/kg · confianza media</span></div></div><div class="drivers"><span>TRM +0,8%</span><span>OCC estable</span><span>retiro en planta</span><span>calidad A</span></div></section>
+          <section class="bid-card beat" data-beat="3"><header><small>MEJORES OFERTAS</small><b>Ordenadas por valor neto</b></header><div class="bid"><span>Comprador A</span><b>$820/kg</b><small>60 días · Urbaser entrega</small><strong>$764 neto</strong></div><div class="bid winner"><span>Comprador B</span><b>$790/kg</b><small>anticipado · retira en CEI</small><strong>$786 neto</strong></div><div class="bid"><span>Comprador C</span><b>$775/kg</b><small>contado · Urbaser entrega</small><strong>$758 neto</strong></div><footer>El mayor precio nominal no siempre deja más valor.</footer></section>
+          <section class="insight-card beat" data-beat="4"><header><small>POR QUÉ</small><span>3 señales</span></header><p>La banda sube por TRM y comparables locales, pero el costo de esperar supera el upside esperado.</p><div><span>Frescura</span><b>Alta</b></div><div><span>Cobertura local</span><b>Media</b></div><div><span>Dispersión</span><b>Controlada</b></div><footer>Recomendación auditable · revisión humana</footer></section>
+        </div>
+      </main>
+    </div>
+    <div class="concept-label">CONCEPTO FUNCIONAL · CIFRAS ILUSTRATIVAS · LA DEFINICIÓN FINAL SE CIERRA EN F0</div>
+  </section>
+
+  <section class="slide build-slide" data-title="Qué vamos a construir" data-beats="5" data-note="No vender cinco proyectos. Son cinco capacidades de un solo producto. SGRI sigue siendo el sistema de registro. El POC de negocio es un insumo funcional valioso, no código heredable. La arquitectura se decide en F0 con Urbaser.">
+    <header class="brandbar"><img src="assets/urbaser.png" alt="Urbaser"><span>SGRI+ · Centro de decisión comercial</span><img src="assets/orbital.png" alt="Orbital Lab"></header>
+    <div class="slide-index">04 / 05</div>
+    <div class="headline compact"><span class="eyebrow">QUÉ VAMOS A CONSTRUIR</span><h2>Un solo producto.<br><em>Cinco capacidades conectadas.</em></h2></div>
+    <div class="build-map">
+      <article class="build-layer l1 beat" data-beat="1"><i>01</i><div><span>FUNDACIÓN DE DATOS</span><b>SGRI + colector de mercado</b><small>integración · ETL · calidad · linaje · fuentes/licencias</small></div><strong>datos comparables</strong></article>
+      <article class="build-layer l2 beat" data-beat="2"><i>02</i><div><span>INTELIGENCIA COMERCIAL</span><b>Banda, confianza y acción</b><small>baseline · cuantiles · drivers · valor neto · MLOps</small></div><strong>decisión defendible</strong></article>
+      <article class="build-layer l3 beat" data-beat="3"><i>03</i><div><span>WORKBENCH DEL COORDINADOR</span><b>Prioridades expresadas en dinero</b><small>hoy · ficha del lote · simulador · alertas accionables</small></div><strong>adopción diaria</strong></article>
+      <article class="build-layer l4 beat" data-beat="4"><i>04</i><div><span>MERCADO PRIVADO</span><b>Lotes, invitados, pujas y adjudicación</b><small>compradores verificados · valor neto · auditoría</small></div><strong>competencia controlada</strong></article>
+      <article class="build-layer l5 beat" data-beat="5"><i>05</i><div><span>MEDICIÓN Y APRENDIZAJE</span><b>Cada cierre mejora el siguiente</b><small>impacto · overrides · drift · gobierno · transferencia</small></div><strong>margen medible</strong></article>
+      <div class="build-beam"><i></i></div>
+    </div>
+    <aside class="reuse-box beat" data-beat="5"><span>REUTILIZAMOS</span><b>SGRI como registro operativo</b><small>inventario · maestros · facturación · trazabilidad</small><hr><span>CONSTRUIMOS</span><b>la capa de decisión y mercado</b><small>sin duplicar lo que ya funciona</small></aside>
+    <div class="tech-guard beat" data-beat="5"><span>RESTRICCIONES CONOCIDAS</span><b>SQL Server · IIS / on-prem · Azure</b><i>La arquitectura final se define y aprueba en F0.</i></div>
+  </section>
+
+  <section class="slide gantt-slide" data-title="Fases y tiempos" data-beats="6" data-note="La inteligencia de precios va antes que el marketplace porque crea valor aunque las ventas sigan cerrándose como hoy. El calendario corre desde el acceso efectivo al SGRI. Antes de contrato debemos alinear el hito técnico que habilita el inicio de F3 para que el solape sea compatible con el segundo desembolso.">
+    <header class="brandbar"><img src="assets/urbaser.png" alt="Urbaser"><span>SGRI+ · Centro de decisión comercial</span><img src="assets/orbital.png" alt="Orbital Lab"></header>
+    <div class="slide-index">05 / 05</div>
+    <div class="headline compact"><span class="eyebrow">PLAN DE EJECUCIÓN</span><h2>13 semanas para llegar<br><em>a un piloto medible.</em></h2><p>La inteligencia de precios va primero. El marketplace escala después de probar la decisión.</p></div>
+    <div class="gantt">
+      <div class="weeks"><span>FASE</span><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b>10</b><b>11</b><b>12</b><b>13</b></div>
+      <article class="g-row beat" data-beat="1"><div><i>F0</i><b>Definición y especificación</b><small>arquitectura · datos · métricas</small></div><span class="bar f0" style="--start:1;--len:2">F0</span></article>
+      <article class="g-row beat" data-beat="2"><div><i>F1</i><b>Colector de datos y ETL</b><small>SGRI + señales externas + QA</small></div><span class="bar f1" style="--start:3;--len:3">F1</span></article>
+      <article class="g-row beat" data-beat="3"><div><i>F2</i><b>Inteligencia de precios</b><small>banda · confianza · valor neto</small></div><span class="bar f2" style="--start:5;--len:4">F2</span></article>
+      <article class="g-row beat" data-beat="4"><div><i>F3</i><b>Workbench del coordinador</b><small>decisión · alertas · operación</small></div><span class="bar f3" style="--start:7;--len:4">F3</span></article>
+      <article class="g-row beat" data-beat="5"><div><i>P</i><b>Piloto y medición</b><small>3 materiales · región acotada</small></div><span class="bar pilot" style="--start:10;--len:3">PILOTO</span></article>
+      <article class="g-row beat" data-beat="6"><div><i>F4</i><b>Portal de compradores</b><small>mercado privado · transferencia</small></div><span class="bar f4" style="--start:12;--len:2">F4</span></article>
+      <div class="week-cursor"><i></i></div>
+    </div>
+    <div class="gates beat" data-beat="6"><article><span>SEM 2</span><b>Spec + arquitectura</b></article><article><span>SEM 8</span><b>Inteligencia operativa</b></article><article><span>SEM 12</span><b>Impacto medido</b></article><article><span>SEM 13</span><b>Portal + transferencia</b></article></div>
+    <div class="offer-line beat" data-beat="6"><div><span>INVERSIÓN DEL PROGRAMA</span><b>$70 M COP + IVA</b></div><div><span>DESEMBOLSOS</span><b>20% firma · 30% inicio F3 · 50% entrega final</b></div><i>El calendario inicia con acceso efectivo a los datos del SGRI.</i></div>
+  </section>
+</main>
+
+<nav class="controls" aria-label="Controles del deck"><button id="prev" aria-label="Anterior">←</button><span id="counter">1.0 / 5</span><i><b id="progress"></b></i><span id="title">Entender el negocio</span><button id="pause" aria-label="Pausar movimiento">Ⅱ</button><button id="notes" aria-label="Notas">N</button><button id="fullscreen" aria-label="Pantalla completa">⛶</button><button id="next" aria-label="Siguiente">→</button></nav>
+<aside id="note" class="note" hidden><span>NOTA DEL PRESENTADOR</span><p id="note-copy"></p></aside>
+<script src="deck.js"></script>
+</body>
+</html>
